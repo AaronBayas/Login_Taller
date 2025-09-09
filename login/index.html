@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Login MVC - Ultra Moderno</title>
+  <link rel="stylesheet" href="app/globals.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card fade-in-modern">
+      <div class="text-center">
+        <div class="modern-icon">
+          <span class="material-icons" style="font-size: inherit;">account_circle</span>
+        </div>
+        <h1 class="modern-title">Iniciar Sesión</h1>
+        <p class="modern-subtitle">Accede a tu cuenta con estilo</p>
+      </div>
+
+      <form id="loginForm">
+        <div class="modern-input-group">
+          <input type="email" id="email" name="email" class="modern-input" placeholder="Correo electrónico" required>
+          <span class="material-icons input-icon">email</span>
+          <div id="emailError" class="modern-message modern-error" style="display: none;"></div>
+        </div>
+
+        <div class="modern-input-group">
+          <input type="password" id="password" name="password" class="modern-input" placeholder="Contraseña" required>
+          <span class="material-icons input-icon">lock</span>
+          <div id="passwordError" class="modern-message modern-error" style="display: none;"></div>
+        </div>
+
+        <button type="submit" id="loginBtn" class="modern-button">
+          <span class="material-icons" id="loginIcon">login</span>
+          <span id="loginText">Iniciar Sesión</span>
+          <div id="loginSpinner" class="loading-spinner" style="display: none;"></div>
+        </button>
+
+        <div id="generalError" class="modern-message modern-error" style="display: none;"></div>
+        <div id="successMessage" class="modern-message modern-success" style="display: none;"></div>
+      </form>
+
+      <div class="text-center mt-6">
+        <a href="#" class="modern-link">¿Olvidaste tu contraseña?</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="dashboard" class="login-container" style="display: none;">
+    <div class="login-card fade-in-modern">
+      <div class="text-center">
+        <div class="modern-icon">
+          <span class="material-icons" style="font-size: inherit;">dashboard</span>
+        </div>
+        <h1 class="modern-title">¡Bienvenido!</h1>
+        <p class="modern-subtitle mb-6">Has iniciado sesión correctamente</p>
+        <button id="logoutBtn" class="modern-button">
+          <span class="material-icons">logout</span>
+          <span>Cerrar Sesión</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts MVC -->
+  <script src="js/models/User.js"></script>
+  <script src="js/views/LoginView.js"></script>
+  <script src="js/controllers/LoginController.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
